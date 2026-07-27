@@ -6,7 +6,8 @@
         { 
             "binding": "DB", 
             "database_name": "dinner_invite_db", 
-            "database_id": "7ef12458-0d37-4a17-b7aa-13668505cd90" 
+            "database_id": "7ef12458-0d37-4a17-b7aa-13668505cd90",
+            "migrations_dir": "src/infrastructure/d1/migrations"
         } 
     ] 
 }
